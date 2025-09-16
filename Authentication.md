@@ -91,7 +91,7 @@ graph TB
         UP --> EA[External Auth]
         SSO --> EA
         MFA --> EA
-        EA --> Auth0[Auth0/Supabase]
+        EA --> Auth0[Auth0/Other]
         EA --> OIDC[OIDC]
         EA --> SAML[SAML]
     end
@@ -303,7 +303,7 @@ auth:
 ```yaml
 # config.yaml
 auth:
-  provider: auth0  # or supabase, clerk, etc.
+  provider: auth0  # or clerk, custom, etc.
   auth0:
     domain: ${AUTH0_DOMAIN}
     client_id: ${AUTH0_CLIENT_ID}

@@ -2,7 +2,7 @@
 
 ## Overview
 
-Consolidate all Fleet tooling into a single, developer-friendly CLI (`fleet`) similar to Supabase CLI, while keeping the agent binary separate and lightweight.
+Consolidate all Fleet tooling into a single, developer-friendly CLI (`fleetctl`), while keeping the agent binary separate and lightweight.
 
 ## Current State vs Future State
 
@@ -50,7 +50,7 @@ fleet (CLI)
 
 ### Development Commands
 ```bash
-# Start all services locally (like 'supabase start')
+# Start all services locally
 fleet start [--exclude postgres,clickhouse]
 
 # Stop all services
@@ -138,7 +138,7 @@ fleet config list
 
 ## Configuration File (config.toml)
 
-Similar to Supabase's approach:
+Following modern CLI patterns:
 
 ```toml
 # config.toml
@@ -318,19 +318,19 @@ fleet deploy --env production  # Explicit override
 - **Time to First Success**: <5 minutes from install to running stack
 - **Support Tickets**: Reduction in CLI-related issues
 
-## Comparison with Supabase CLI
+## CLI Features Overview
 
-| Feature | Supabase | Fleet (Proposed) |
-|---------|----------|------------------|
-| Single Binary | ✓ | ✓ |
-| Local Development | `supabase start` | `fleet start` |
-| Configuration | config.toml | config.toml |
-| Project Init | `supabase init` | `fleet init` |
-| Migrations | `supabase db migrate` | `fleet db migrate` |
-| Type Generation | `supabase gen types` | `fleet generate types` |
-| Multi-environment | ✓ | ✓ |
-| Interactive Mode | ✓ | ✓ |
-| Docker Integration | ✓ | ✓ |
+| Feature | Fleet CLI |
+|---------|-----------|
+| Single Binary | ✓ |
+| Local Development | `fleetctl start` |
+| Configuration | config.toml |
+| Project Init | `fleetctl init` |
+| Migrations | `fleetctl db migrate` |
+| Type Generation | `fleetctl generate types` |
+| Multi-environment | ✓ |
+| Interactive Mode | ✓ |
+| Docker Integration | ✓ |
 
 ## Next Steps
 

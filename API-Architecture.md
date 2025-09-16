@@ -6,7 +6,7 @@ fleetd uses a modern API architecture based on Connect RPC (gRPC-Web compatible)
 
 ## Design Principles
 
-Following the Supabase model:
+Following modern open-source principles:
 - **Same Product**: OSS and cloud versions use identical code and APIs
 - **Self-Contained OSS**: Open-source version is fully functional without cloud dependencies
 - **Cloud Enhancements**: Managed offering adds scalability, infrastructure, and enterprise features
@@ -69,7 +69,7 @@ auth_providers:
 
 ```yaml
 auth_providers:
-  - type: supabase_auth  # Or Auth0, Clerk, etc.
+  - type: jwt_auth  # Or Auth0, Clerk, etc.
   - type: sso
     providers:
       - google
@@ -201,7 +201,7 @@ spec:
         image: fleetd/fleets-cloud:latest
         env:
         - name: AUTH_PROVIDER
-          value: "supabase"
+          value: "jwt"
         - name: TELEMETRY_ENDPOINT
           value: "internal-telemetry:4317"
 ```
