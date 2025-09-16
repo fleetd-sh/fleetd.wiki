@@ -4,30 +4,30 @@ Welcome to the fleetd documentation! fleetd is a comprehensive device fleet mana
 
 ## Getting Started
 
-- **[Quick Start Guide](Quick-Start)** - Get fleetd running in minutes
-- **[Installation Guide](Installation)** - Detailed installation instructions
-- **[Device Provisioning](Device-Provisioning)** - Provision your first device
+- **[Quick Start Guide](quick_start)** - Get fleetd running in minutes
+- **[Installation Guide](installation)** - Detailed installation instructions
+- **[Device Provisioning](device_provisioning)** - Provision your first device
 
 ## Core Documentation
 
 ### Architecture
-- **[System Architecture](Architecture)** - Overall system design
-- **[API Architecture](API-Architecture)** - API design and patterns
-- **[Data Architecture](Data-Architecture)** - Data flow and storage
-- **[Authentication](Authentication)** - Security and authentication
+- **[System Architecture](architecture)** - Overall system design
+- **[API Architecture](api_architecture)** - API design and patterns
+- **[Data Architecture](data_architecture)** - Data flow and storage
+- **[Authentication](authentication)** - Security and authentication
 
 ### User Guides
-- **[Fleet Management](Fleet-Management)** - Managing device fleets
-- **[Software Lifecycle](Software-Lifecycle)** - Managing software deployments
-- **[IoT Device Support](IoT-Device-Support)** - Supported device types
+- **[Fleet Management](fleet_management)** - Managing device fleets
+- **[Software Lifecycle](software_lifecycle)** - Managing software deployments
+- **[IoT Device Support](iot_device_support)** - Supported device types
 
 ### Development
-- **[Developer Guide](Developer-Guide)** - Getting started with development
-- **[API Reference](API-Reference)** - Complete API documentation
+- **[Developer Guide](developer_guide)** - Getting started with development
+- **[API Reference](api_reference)** - Complete API documentation
 
 ### Operations
-- **[Production Guide](Production-Guide)** - Running fleetd in production
-- **[Deployment Guide](Deployment)** - Deployment strategies
+- **[Production Guide](production_guide)** - Running fleetd in production
+- **[Deployment Guide](deployment)** - Deployment strategies
 
 ## Components
 
@@ -60,4 +60,4 @@ fleetd provides a complete platform for managing fleets of devices at scale:
 - **Security** - Secure device authentication and communication
 - **Scalability** - Manage from 1 to 100,000+ devices
 
-Start with our **[Quick Start Guide](Quick-Start)** to get fleetd running in minutes!
+Start with our **[Quick Start Guide](quick_start)** to get fleetd running in minutes!
