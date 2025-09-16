@@ -1,1 +1,44 @@
-Welcome to the fleetd wiki!
+# fleetd Wiki
+
+Welcome to the fleetd wiki! This is the central knowledge base for the fleetd edge device management platform.
+
+## Overview
+
+fleetd is a comprehensive platform for managing fleets of edge devices, providing provisioning, monitoring, updates, and security features.
+
+## Quick Links
+
+- [Getting Started](Getting-Started)
+- [Architecture](Architecture)
+- [Installation](Installation)
+- [CLI Reference](CLI-Reference)
+- [API Documentation](API-Documentation)
+- [Device Management](Device-Management)
+- [Deployment Guide](Deployment-Guide)
+- [Troubleshooting](Troubleshooting)
+
+## Components
+
+### Core Binaries
+
+- **fleetd** - Edge device agent that runs on managed devices
+- **fleets** - Central management server
+- **fleetctl** - Command-line management tool
+
+### Platform Services
+
+- PostgreSQL - Primary database
+- VictoriaMetrics - Time-series metrics
+- Loki - Log aggregation
+- Valkey - Cache and pub/sub
+- Web Dashboard - Management UI
+
+## Community
+
+- [GitHub Issues](https://github.com/fleetd-sh/fleetd/issues)
+- [Discussions](https://github.com/fleetd-sh/fleetd/discussions)
+- [Contributing Guide](Contributing)
+
+## License
+
+MIT License - See [LICENSE](https://github.com/fleetd-sh/fleetd/blob/main/LICENSE) file for details.
