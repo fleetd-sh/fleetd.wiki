@@ -8,14 +8,22 @@ fleetd is a comprehensive platform for managing fleets of edge devices, providin
 
 ## Quick Links
 
-- [Getting Started](Getting-Started)
-- [Architecture](Architecture)
-- [Installation](Installation)
-- [CLI Reference](CLI-Reference)
-- [API Documentation](API-Documentation)
-- [Device Management](Device-Management)
-- [Deployment Guide](Deployment-Guide)
-- [Troubleshooting](Troubleshooting)
+### Getting Started
+- [Getting Started](getting_started)
+- [Quick Start Guide](../QUICK_START.md)
+
+### Architecture & Design
+- [Architecture](architecture)
+- [Dual API Architecture](dual_api_architecture)
+
+### Deployment & Operations
+- [Self-Hosted Deployment](self_hosted_deployment)
+- [Production Deployment](production_deployment)
+- [TLS Configuration](tls_configuration)
+
+### Reference
+- [CLI Reference](cli_reference)
+- [Roadmap](roadmap)
 
 ## Components
 
