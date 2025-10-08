@@ -38,7 +38,7 @@ fleetd is a production-ready fleet management system with most features fully im
 - [ ] **Security Guide** - Hardening and best practices
 - [ ] **Troubleshooting Guide** - Common issues and solutions
 
-## Phase 3: Enhanced Features (1-2 weeks) 🌟
+## Phase 3: Enhanced Features (1-2 weeks)
 
 ### Advanced Device Management
 - [ ] **Device Groups** - Logical grouping and bulk operations
@@ -58,7 +58,7 @@ fleetd is a production-ready fleet management system with most features fully im
 - [ ] **Backup & Restore** - Automated backup strategies
 - [ ] **High Availability** - Active-passive failover
 
-## Phase 4: Ecosystem (1 month) 🌐
+## Phase 4: Ecosystem (1 month)
 
 ### Integrations
 - [ ] **CI/CD Pipelines** - GitHub Actions, GitLab CI integration
@@ -78,14 +78,14 @@ fleetd is a production-ready fleet management system with most features fully im
 - [ ] **Public Registry** - Community-maintained device definitions
 - [ ] **Training Materials** - Video tutorials and workshops
 
-## Non-Goals / Out of Scope ❌
+## Non-Goals / Out of Scope
 
 - Mobile device management (MDM)
 - Consumer IoT devices
 - Real-time video streaming
 - Edge AI/ML training (inference supported)
 
-## Success Metrics 📊
+## Success Metrics
 
 ### Phase 1 Complete When:
 - Device can register and send telemetry
@@ -105,14 +105,14 @@ fleetd is a production-ready fleet management system with most features fully im
 - Complete documentation
 - Active community engagement
 
-## Timeline Summary 📅
+## Timeline Summary
 
 | Phase | Duration | Target Date | Status |
 |-------|----------|------------|--------|
 | Phase 1: Integration | 1-2 days | This week | In Progress |
-| Phase 2: Production | 3-5 days | Next week | 📋 Planned |
-| Phase 3: Enhanced | 1-2 weeks | This month | 📋 Planned |
-| Phase 4: Ecosystem | 1 month | Q1 2025 | 🔮 Future |
+| Phase 2: Production | 3-5 days | Next week | Planned |
+| Phase 3: Enhanced | 1-2 weeks | This month | Planned |
+| Phase 4: Ecosystem | 1 month | Q1 2025 | Future |
 
 ## Quick Wins
 
@@ -122,7 +122,7 @@ These can be completed in under an hour each:
 3. Test device registration (15 minutes)
 4. Connect one fleetctl command (30 minutes)
 
-## Technical Debt 🧹
+## Technical Debt
 
 Minor items to address:
 - Token revocation implementation

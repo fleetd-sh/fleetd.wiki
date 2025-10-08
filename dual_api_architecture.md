@@ -4,7 +4,7 @@ fleetd uses a dual API architecture to separate high-volume device traffic from 
 
 ## Components
 
-### 📡 Device API
+### Device API
 **Port:** 8080
 **Binary:** `device-api`
 **Purpose:** High-volume device communications
@@ -19,7 +19,7 @@ The Device API handles all direct device communications:
 
 This API is optimized for high throughput and can scale independently based on device fleet size.
 
-### 🎛️ Platform API
+### Platform API
 **Port:** 8090
 **Binary:** `platform-api`
 **Purpose:** Platform management and control plane

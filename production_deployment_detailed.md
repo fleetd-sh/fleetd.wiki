@@ -475,7 +475,6 @@ Based on the implemented features:
 - **Documentation**: https://docs.fleetd.sh
 - **Issues**: https://github.com/fleetd/fleetd/issues
 - **Community**: https://discord.gg/fleetd
-- **Commercial Support**: support@fleetd.sh
 
 ## License
 
